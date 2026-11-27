@@ -41,8 +41,8 @@
         "EUD GRP support",
         "EUD ANIM support for HD and HD2 graphics",
         "Fast map download over Beacon.Link",
-        "Enhanced Script: a map can carry JavaScript or TypeScript that changes the rules and draws its own screens, in single player and multiplayer.",
-        "Translation: other players' chat and the texts of a map are translated into your language by a model that runs on your PC."
+        "Enhanced Script: JavaScript/TypeScript map scripts for custom game rules and graphics",
+        "Automatic translation of chat and map texts by a model that runs on your PC"
       ],
       "note": "Requires an installed copy of StarCraft: Remastered.",
       "screenshots": ["A 1.16 EUD map drawing the GRPs it writes to memory", "An EUD map replacing the Marine's HD graphics with an anim", "Skill Arena, a test map made with Enhanced Script: the map draws its hero select screen", "Skillshots, range circles and the skill bar of Skill Arena, drawn by the map's script"],
