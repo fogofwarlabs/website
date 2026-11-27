@@ -86,6 +86,13 @@
             </header>
             <div class="project-body">
               <p>{{ entry.description }}</p>
+              {% if entry.features is defined %}
+              <ul class="project-features">
+                {% for feature in entry.features %}
+                <li>{{ feature }}</li>
+                {% endfor %}
+              </ul>
+              {% endif %}
               {% if entry.note is defined %}
               <p class="project-note">{{ entry.note }}</p>
               {% endif %}

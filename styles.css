@@ -143,6 +143,9 @@ h2, .project-banner h3 {
 .banner-text p { margin-top: 4px; color: #c3d2da; font-size: .9em; }
 .project-body { padding: 18px 24px 21px; }
 .project-body > p:first-child { max-width: 72ch; }
+.project-features { max-width: 72ch; margin: 8px 0 0; padding-left: 1.2em; }
+.project-features li { margin-top: 3px; }
+.project-features li::marker { color: var(--cyan); }
 .project-note { margin-top: 7px; color: var(--muted); font-size: .91em; }
 .project-body > .quiet-link { display: inline-block; margin: 13px 16px 0 0; }
 .address-label { display: block; margin-block: 15px 4px; color: #aec6cd; font-weight: 600; font-size: .9em; }
