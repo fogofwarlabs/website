@@ -41,6 +41,7 @@
         "EUD GRP 지원",
         "HD와 HD2 그래픽을 바꾸는 EUD ANIM 지원",
         "Beacon.Link 고속 맵 전송",
+        "롤백 넷코드: Beacon.Link 게임은 다른 플레이어의 커맨드를 예측해 입력 지연과 게임 멈춤을 줄임",
         "Enhanced Script: 게임 규칙과 커스텀 그래픽을 지정하는 JavaScript/TypeScript 기반 맵 스크립트",
         "자동 번역: PC에서 실행되는 번역 모델로 채팅과 맵 문구 번역"
       ],

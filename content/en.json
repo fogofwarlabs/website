@@ -41,6 +41,7 @@
         "EUD GRP support",
         "EUD ANIM support for HD and HD2 graphics",
         "Fast map download over Beacon.Link",
+        "Rollback netcode: Beacon.Link games predict the other players' commands to cut input delay and stalls",
         "Enhanced Script: JavaScript/TypeScript map scripts for custom game rules and graphics",
         "Automatic translation of chat and map texts by a model that runs on your PC"
       ],
