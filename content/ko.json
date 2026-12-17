@@ -9,7 +9,7 @@
   "library": "모드 갤러리",
   "installation": "런처에서 모드 설치하기",
   "heroDescription": "SC4J는 Fog of War Labs가 Java로 개발하는 오픈소스 실시간 전략 게임 엔진입니다. 유닛의 이동과 전투를 시뮬레이션하고, 렌더링과 리플레이를 지원합니다. SC4J로 만든 게임은 모드로 배포합니다. 런처에서 원하는 모드를 골라 설치하고 실행할 수 있습니다.",
-  "socialDescription": "런처는 친구들과 채팅하고 멀티플레이 방을 찾는 소셜 플랫폼이기도 합니다. 각 런처는 탈중앙화 네트워크인 Beacon.Link에 피어로 참여해 방 목록과 플레이어의 접속 상태를 공유합니다.",
+  "socialDescription": "런처는 친구들과 채팅하고 멀티플레이 방을 찾는 소셜 플랫폼이기도 합니다. 각 런처는 탈중앙화 네트워크인 Beacon.Link에 노드로 참여해 방 목록과 플레이어의 접속 상태를 공유합니다.",
   "downloadNavigation": "다운로드",
   "downloadTitle": "SC4J 런처 다운로드",
   "download": "GitHub 릴리즈 보기",
